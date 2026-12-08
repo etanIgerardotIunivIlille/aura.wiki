@@ -1,0 +1,1 @@
+Aura — logiciel libre sous GPL-3.0-or-later · © 2026 Etan Gerardot
